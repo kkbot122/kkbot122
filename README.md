@@ -1,37 +1,71 @@
 <div align="center">
 
-![akaza_face](https://github.com/user-attachments/assets/5ac88611-75cc-4ff9-b204-9bc31c82530d)
+  <img width="434" height="366" alt="image" src="https://github.com/user-attachments/assets/5a3063d4-94fe-470b-96f3-597dbf569d8c" style="border-radius: 15px;" />
+  <br>
 
-### Are we still stalking people in the big 26?
+  <h2>Are we still stalking people in the big 26? 👀</h2>
+  <p><i>But anyways since you are here, Yea I am a Full Stack Developer.</i></p>
 
-But anyways since you are here, Yea I am a Full Stack Developer. 
+  <a href="https://www.linkedin.com/in/kisna-kanti/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://kisna-kanti.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-101010?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
 
-<a href="https://www.linkedin.com/in/kisna-kanti/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://kisna-kanti.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-101010?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+  <br><br><br>
 
-### 🚧 What I'm currently hyper-fixating on
-- Getting that juicy paycheck😋.
-- Trying to grind dsa until a MAANG recruiter finally rejects me. (TRYING) 
-- Trying to make a STUPID llm understand human brains.
+  <h3>🚧 What I'm currently hyper-fixating on</h3>
+  <table align="center">
+    <tr>
+      <td align="left">💰 Getting that juicy paycheck 😋</td>
+    </tr>
+    <tr>
+      <td align="left">⚔️ Grinding C++ DSA until a MAANG recruiter finally rejects me. (TRYING)</td>
+    </tr>
+    <tr>
+      <td align="left">🧠 Trying to make a STUPID llm understand human brains.</td>
+    </tr>
+  </table>
 
-### ⚔️ What ts is all about
-*(a.k.a what will fuel my materialistic ahh)*
+  <br>
 
-- **The Bread & Butter:** `Next.js`, `Node.js`, `PostgreSQL`
-- **The "I am him":** `Typescript`, `NestJS`
-- **The "This guy might know some things":** `System Design`, and a sprinkle of `Cloud & DevOps`
+  <h3>⚡ What ts is all about</h3>
+  <p><i>(a.k.a what will fuel my materialistic ahh)</i></p>
+  <table align="center">
+    <tr>
+      <td align="right"><b>The Bread & Butter 🍞</b></td>
+      <td align="left"><code>Next.js</code> • <code>Node.js</code> • <code>PostgreSQL</code></td>
+    </tr>
+    <tr>
+      <td align="right"><b>The "I am him" 🗿</b></td>
+      <td align="left"><code>TypeScript</code> • <code>NestJS</code></td>
+    </tr>
+    <tr>
+      <td align="right"><b>The "This guy might know some things" 🧐</b></td>
+      <td align="left"><code>System Design</code> • <code>Cloud & DevOps</code></td>
+    </tr>
+  </table>
 
-### 📈 Proof I actually build things
-*(If the graph isn't green, I was probably doom scrolling)*
+  <br>
 
+  <h3>📈 Proof I actually build things</h3>
+  <p><i>(If the graph isn't green, I was probably doom scrolling)</i></p>
+  
+  <div align="center">
+    
+  <img src="https://streak-stats.demolab.com/?user=kkbot122&hide_border=true&bg_color=000000&title_color=ff007f&text_color=ffffff&icon_color=ff007f&ring_color=ff007f&fire_color=ff007f" width="48%" alt="GitHub Streak" />
+    
+  <br><br>
+    
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kkbot122&hide_border=true&bg_color=000000&color=ff007f&line=ff007f&point=ffffff&area=true" width="98%" alt="GitHub Activity Graph" />
+  </div>
 
-### 🤝 Let's Build Together
-Got a complex backend problem? Need someone to architect a micro-SaaS? Or just want to argue about why Claude Code is superior? 
+  <br><br><br>
 
-Drop a message. *Just don't steal my code without starring the repo first.*
+  <h3>🤝 Let's Build Together</h3>
+  <p>Got a complex backend problem? Need someone to architect a micro-SaaS? Or just want to argue about why Claude Code is superior?</p>
+  
+  <p>Drop a message. <br><b><i>Just don't steal my code without starring the repo first.</i></b></p>
 
 </div>
