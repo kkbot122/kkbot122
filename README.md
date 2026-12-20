@@ -1,71 +1,23 @@
-<div align="center">
+<!-- Made by github-profile/ in the portfolio repo. Edit the words in content/, not here. -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16A34A,100:22C55E&height=180&section=header&text=Hey!%20I'm%20Kisna&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38" width="100%"/>
+<a href="https://kisnak.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="828" alt="Kisna. Software Engineer. I build the parts users never see. If you notice them, it's a bad day."></picture></a>
 
-I build things on the internet, mostly the parts users never see.
+<a href="https://kisnak.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-portfolio-dark.svg"><img src="assets/key-portfolio-light.svg" width="162" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/kisna-kanti/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-linkedin-dark.svg"><img src="assets/key-linkedin-light.svg" width="162" alt="LinkedIn"></picture></a> <a href="https://leetcode.com/u/kisnakk1503"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-leetcode-dark.svg"><img src="assets/key-leetcode-light.svg" width="162" alt="LeetCode"></picture></a> <a href="https://kisnak.in/kisna-kanti-cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-my-cv-dark.svg"><img src="assets/key-my-cv-light.svg" width="162" alt="My CV"></picture></a> <a href="mailto:kisnakk1503@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-say-hello-dark.svg"><img src="assets/key-say-hello-light.svg" width="162" alt="Say hello"></picture></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=F8FAFC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Chief+vibe+coder;Asking+AI+to+help+me+land+a+job" alt="typing animation"/>
+I'm a gearhead. I need to know what's happening under the hood, and backends turned out to have _the best hoods and the least grease._
 
-<br>
+I'm a CS undergrad at Symbiosis Institute of Technology and a software engineering intern at A.P. Moller - Maersk. Software is the one craft where you can take something apart, rebuild it better and ship it the same night. Try that with a gearbox.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kisna-kanti/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-EC4899?style=for-the-badge&logo=vercel&logoColor=white)](https://kisna-kanti.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kisnakk1503)
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img src="assets/heading-projects-light.svg" width="204" alt="Projects"></picture></h2>
 
-</div>
+<a href="https://github.com/kkbot122/Transcodex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-transcodex-dark.svg"><img src="assets/project-transcodex-light.svg" width="411" alt="Transcodex: One upload in. Three resolutions out. Go, Redis, PostgreSQL, FFmpeg, AWS"></picture></a> <a href="https://github.com/kkbot122/Lander"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lander-dark.svg"><img src="assets/project-lander-light.svg" width="411" alt="Lander: Describe a page, then edit it with patches, not rewrites. Rolling back costs zero tokens. Go, Next.js, Redis, PostgreSQL, SSE"></picture></a> <a href="https://github.com/kkbot122/CollabDocs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-collabdocs-dark.svg"><img src="assets/project-collabdocs-light.svg" width="411" alt="CollabDocs: Many cursors, one document. Lose the Wi-Fi, come back, and it catches you up. React, TypeScript, Yjs, CodeMirror, WebSockets, Fastify"></picture></a> <a href="https://github.com/kkbot122/BookMyTickets"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bookmytickets-dark.svg"><img src="assets/project-bookmytickets-light.svg" width="411" alt="BookMyTickets: Two people, one seat. One gets to pay. The other gets a 409. Go, NestJS, Redis, PostgreSQL, BullMQ"></picture></a> <a href="https://github.com/kkbot122/Archon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-archon-dark.svg"><img src="assets/project-archon-light.svg" width="411" alt="Archon: Describe an app in plain English. AI plans it, then a throwaway Docker build checks the AI's homework. Go, Python, Kafka, gRPC, LangGraph"></picture></a> <a href="https://github.com/kkbot122/Redis-Lite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-redis-lite-dark.svg"><img src="assets/project-redis-lite-light.svg" width="411" alt="Redis-Lite: I wanted to know how Redis works, so I built a smaller one. The real one is not worried. C++17, epoll, RESP, LRU cache"></picture></a>
 
-<br>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-skills-dark.svg"><img src="assets/heading-skills-light.svg" width="152" alt="Skills"></picture></h2>
 
-## 🧩 About me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-backend-dark.svg"><img src="assets/skill-backend-light.svg" width="411" alt="Things that stay up: Go, TypeScript, Node.js, Express, Fastify, Python, FastAPI, C++, PostgreSQL, Redis, MongoDB, Prisma"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-distributed-dark.svg"><img src="assets/skill-distributed-light.svg" width="411" alt="Many machines, one truth: Kafka, gRPC, Redis Streams, WebSockets, SSE, Yjs / CRDT"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-cloud-dark.svg"><img src="assets/skill-cloud-light.svg" width="411" alt="When it breaks, there's a graph: AWS, Terraform, Docker, Kubernetes, GitHub Actions, Prometheus, Grafana, Loki"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-frontend-dark.svg"><img src="assets/skill-frontend-light.svg" width="411" alt="Interfaces that stay out of the way: React, Next.js, Tailwind CSS, Framer Motion"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-ai-dark.svg"><img src="assets/skill-ai-light.svg" width="411" alt="Faster, never unreviewed: Claude, Codex, MCP, LangGraph, Ollama, n8n, LiveKit"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-learning-dark.svg"><img src="assets/skill-learning-light.svg" width="411" alt="C# and .NET: C#, .NET, System design"></picture>
 
-I like backend systems that don't fall over, infrastructure that quietly does its job, and the occasional argument about whether Go's error handling is genius or a war crime.
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-now-dark.svg"><img src="assets/heading-now-light.svg" width="254" alt="Meanwhile"></picture></h2>
 
-Most days you'll find me somewhere between architecting a job queue, debugging something at 2am, and wondering why the deploy pipeline is red again.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><img src="assets/now-light.svg" width="411" alt="Right now. Looking for: A problem worth solving. If you have one, I'll build the fix. Learning: Enterprise software, system design, C# and .NET Reading: Articles on claude.dev, to become a better class of vibe coder"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/nap-dark.svg"><img src="assets/nap-light.svg" width="411" alt="If the contribution graph is empty for a week, I was probably chilling. A cat sleeps underneath."></picture>
 
-<br>
-
-## ⚙️ What I reach for
-
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
-<sub align="center">currently obsessed with: LLM agents, RAG, anything that talks back</sub>
-
-<br>
-<br>
-
-## 🚀 Something I'd actually show you
-
-> **Transcodex** — a distributed video transcoding pipeline.
-> Raw uploads go in, parallel FFmpeg workers chew through them, a Redis priority queue keeps order, and a reaper service makes sure nothing dies quietly when a worker crashes.
-> Built it because I wanted to understand distributed systems by breaking one myself.
-
-<br>
-
-<br>
-
-## 🌱 Currently
-
-- grinding DSA, slowly making peace with recursion
-- finishing a B.Tech in CS, picking up a business degree on the side because why not
-- open to a good system design conversation, always
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16A34A,100:22C55E&height=100&section=footer"/>
-
-<div align="center">
-<sub>if the contribution graph is empty for a week, I was probably chilling</sub>
-</div>
+<sub>The cat approved this README without reading the diff. <a href="https://kisnak.in/cat-lab">It does tricks.</a></sub>
